@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: lorenz-project
+Version: 0.1.0
+Summary: Lorenz63 for lab 9 
+Author-email: "Anthony Miranda(lab)" <anmi9780@colorado.edu>
+License: MIT
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: numpy>=1.22
+Requires-Dist: matplotlib>=3.5
+Provides-Extra: dev
+Requires-Dist: build; extra == "dev"
+Requires-Dist: twine; extra == "dev"
+Dynamic: license-file
